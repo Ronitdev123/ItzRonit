@@ -66,7 +66,7 @@ AD-RTS · WEB-RTA · API-RTA · COPO · Practical Ethical Hacking · Mastercard 
 ## ◈ Contact
 
 - **Email:** [dasronit443@gmail.com](mailto:dasronit443@gmail.com)
-- **Phone:** +91 93739 92206
+
 
 ---
 
